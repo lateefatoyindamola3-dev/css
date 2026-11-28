@@ -1,0 +1,1410 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    position: fixed;
+    width: 100%;
+   margin-top: -32px;
+}
+
+.main ul{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+    background-color: white;
+    padding: 20px;
+
+}
+
+.special img{
+    width: 100px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+.pick a{
+    list-style: none;
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: rgb(32, 33, 36);
+}
+
+ul li{
+    list-style: none;
+}
+
+.main ul li input{
+    padding: 10px;
+    margin-top: -20px;
+    border-radius: 25px;
+    border: none;
+    background-color: rgb(245, 246, 247);
+}
+
+.content1{
+    background-color: rgb(26, 115, 232);
+    padding: 25px;
+}
+
+.content1 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(255, 255, 255);
+margin-top: 70px;
+}
+
+.content2{
+    background-color: rgb(232, 240, 254);
+    padding: 20px;
+}
+
+.content2 p span{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 14px;
+font-weight: 700;
+line-height: 24px;
+color: rgb(48, 63, 159);
+}
+
+.content2 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(48, 63, 159);
+}
+
+.content2 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(48, 63, 159);
+}
+
+.content3{
+    margin-top: 70px;
+    display: flex;
+    gap: 90px;
+}
+
+.sub-content3 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 64px;
+font-weight: 700;
+line-height: 72px;
+color: rgb(32, 33, 36);
+margin-left: 30px;
+width: 600px;
+}
+
+.sub-content3 p{
+    margin-top: 40px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-left: 30px;
+width: 600px;
+}
+
+.sub1-content3 img{
+    width: 500px;
+    margin-top: 40px;
+}
+
+.content4{
+    margin-top: 100px;
+    display: flex;
+    margin-left: 30px;
+    justify-content: center;
+    gap: 30px;
+    margin-right: 30px;
+}
+
+.view-content4{
+    background-color: rgb(245, 246, 247); 
+    height: 606.163px;
+    padding: 32px;  
+    min-height: auto;
+    max-width: 100%;
+    border: 0px solid;
+    border-radius: 30px;
+    width: 500px;
+}
+
+.content4 .view-content4 img{
+    width: 250px;
+}
+
+.view-content4 h1{
+    margin-top: 30px;
+}
+
+.view-content4 p{
+    margin-top: 40px;
+}
+
+a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 500;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+}
+
+.button{
+    margin-top: 60px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 20px ;
+border:2px solid rgb(57, 114, 198);
+text-align: center;
+margin: 50px 80px;
+padding: 12px;
+}
+
+.button:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.button a{
+    text-decoration: none;
+    padding: 12px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+}
+
+.content5{
+    margin-top: 35px;
+    background-color: rgb(245, 246, 247);
+    padding-bottom: 40px;
+}
+
+.sub-content5{
+    display: flex;
+    /* margin-top: 30px;
+    margin-left: 20px; */
+}
+
+.sub-content5 h1{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.sub-content5 p{
+    margin-top: 30px;
+    margin-left: 20px;
+    width: 700px;
+}
+
+.button1{
+     margin-top: 80px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+margin-top: 35px;
+margin-left: 300px;
+padding: 12px 35px ;
+}
+
+.button1:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.button1 a{
+    text-decoration: none;
+    padding: 12px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+}
+
+.content5 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 48px;
+font-weight: 700;
+line-height: 60px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content5{
+     margin-top: 50px;
+    display: flex;
+    margin-left: 30px;
+    align-items: center;
+    gap: 30px;
+    margin-right: 30px;
+}
+
+.sub1-content5 .move{
+    background-color: rgb(255, 255, 255);
+      height: 450px;
+    padding: 32px;  
+    min-height: auto;
+    max-width: 100%;
+    border: 0px solid;
+    border-radius: 30px;
+    width: 500px;
+    text-align: center;
+}
+.move h1{
+    margin-top: 120px;
+}
+
+.move h1 a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(33, 32, 36);
+margin-top: 120px;
+}
+
+.move p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+}
+
+.content6{
+    display: flex;
+    margin-top: 30px;
+}
+
+.sub-content6 h1{
+    margin-left: 20px;
+}
+
+.content6 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 48px;
+font-weight: 700;
+line-height: 60px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content6 p{
+     margin-top: 30px;
+    margin-left: 20px;
+    width: 700px;
+}
+
+.content6 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+}
+
+.button2{
+    margin-top: -0px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+margin-left: 300px;
+padding: 12px 35px ;
+}
+
+.button2:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.button2 a{
+    text-decoration: none;
+    padding: 12px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+}
+
+.content7{
+    margin-top: 80px;
+    display: flex;
+    margin-left: 30px;
+    justify-content: center;
+    gap: 30px;
+    margin-right: 30px;
+}
+
+.nas-content7{
+    background-color: rgb(245, 246, 247); 
+    height: 606.163px;
+    padding: 32px;  
+    min-height: auto;
+    max-width: 100%;
+    border: 0px solid;
+    border-radius: 30px;
+    width: 500px;
+}
+
+.content7 .nas-content7 img{
+    width: 300px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.nas-content7 h1 a{
+    margin-top: 50px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 500;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.nas-content7 h1{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.nas-content7 p{
+    text-align: center;
+    margin-top: 40px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+}
+
+.nas-content7 span{
+    font-family: Roboto, "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 12px;
+font-weight: 500;
+line-height: 16px;
+color: rgb(23, 78, 166);
+}
+
+.button3{
+      margin-top: 60px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 20px ;
+border:2px solid rgb(57, 114, 198);
+text-align: center;
+margin: 50px 80px;
+padding: 12px;
+}
+
+.button3 a{
+    text-decoration: none;
+    padding: 20px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+}
+
+.button3 a:hover{
+   color: rgb(26, 115, 232);
+}
+
+.content8{
+    background-color: rgb(245, 246, 247);
+    margin-top: 40px;
+}
+
+.sub-content8{
+    display: flex;
+}
+
+.sub-content8 h1{
+    margin-top: 50px;
+    margin-left: 25px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 500;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content8 p{
+    margin-top: 40px;
+    margin-left: 25px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content8 img{
+    width: 320px;
+    margin-top: 70px;
+}
+
+.button4{
+      margin-top: 20px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 20px ;
+border:2px solid rgb(57, 114, 198);
+text-align: center;
+margin: 50px 370px;
+padding: 12px;
+}
+
+.button4 a{
+    text-decoration: none;
+    padding: 20px;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+}
+
+.button4 a:hover{
+     color: rgb(26, 115, 232);
+}
+
+.content9{
+    display: flex;
+    margin-top: 60px;
+}
+
+.sub-content9{
+    margin-left: 30px;
+    width: 400px;
+}
+
+.sub-content9 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content9 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content9 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content9 p a:hover{
+    text-decoration: underline;
+}
+
+.button5 a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button5{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 10px 20px ;
+margin-right: 150px;
+text-align: center;
+}
+
+.button5:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content9{
+    margin-left: 30px;
+    width: 400px;
+}
+
+.sub1-content9 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content9 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.annoying a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.annoying{
+    margin-top: 70px;
+}
+
+.sub2-content9{
+    margin-left: 30px;
+    margin-right: 20px;
+    width: 400px;
+}
+
+.sub2-content9 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content9 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.annoying a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.annoying1{
+    margin-top: 15px;
+}
+
+.mother{
+    background-color: rgb(245, 246, 247);
+    margin-top: 70px;
+    height: 420px;
+}
+
+.content10{
+    display: flex;
+}
+
+.sub-content10{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub-content10 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content10 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content10 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content10 p a:hover{
+    text-decoration: underline;
+}
+
+.button6 a{
+ font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button6{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 10px 20px ;
+margin-right: 200px;
+text-align: center;
+}
+
+.button6:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content10{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub1-content10 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content10 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.dance a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.dance{
+    margin-top: 50px;
+}
+
+.sub2-content10{
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub2-content10 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content10 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.dance a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.dance1{
+    margin-top: 25px;
+}
+
+.content11{
+    display: flex;
+}
+
+.sub-content11{
+    margin-left: 30px;
+    margin-top: 50px;
+    width: 400px;
+}
+
+.sub-content11 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content11 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content11 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content11 p a:hover{
+    text-decoration: underline;
+}
+
+.button7 a{
+ font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button7{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 12px 30px ;
+margin-right: 100px;
+text-align: center;
+}
+
+.button7:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content11{
+    margin-left: 30px;
+    margin-top: 50px;
+    width: 400px;
+}
+
+.sub1-content11 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content11 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.ceddy a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.ceddy{
+    margin-top: 25px;
+}
+
+.sub2-content11{
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 50px;
+    width: 400px;
+}
+
+.sub2-content11 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content11 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.ceddy a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.ceddy1{
+    margin-top: 80px;
+}
+
+.father{
+    background-color: rgb(245, 246, 247);
+    margin-top: 70px;
+    height: 450px;
+}
+
+.content12{
+    display: flex;
+}
+
+.sub-content12{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub-content12 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content12 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content12 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content12 p a:hover{
+    text-decoration: underline;
+}
+
+.button8 a{
+ font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button8{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 12px 10px ;
+margin-right: 200px;
+text-align: center;
+}
+
+.button8:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content12{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub1-content12 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content12 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.mama a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.mama{
+    margin-top: 80px;
+}
+
+.sub2-content12{
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub2-content12 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content12 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.mama a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.mama1{
+    margin-top: 25px;
+}
+
+.content13{
+    display: flex;
+}
+
+.sub-content13{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub-content13 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content13 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content13 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content13 p a:hover{
+    text-decoration: underline;
+}
+
+.button9 a{
+ font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button9{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 12px 30px ;
+margin-right: 130px;
+text-align: center;
+}
+
+.button9:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content13{
+    margin-left: 30px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub1-content13 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content13 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.dada a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.dada{
+    margin-top: 25px;
+}
+
+.sub2-content13{
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 70px;
+    width: 400px;
+}
+
+.sub2-content13 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content13 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.dada a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.dada1{
+    margin-top: 25px;
+}
+
+.finally{
+    background-color: rgb(245, 246, 247);
+    margin-top: 70px;
+    height: 1000px;
+}
+
+.content14{
+    display: flex;
+    margin-bottom: 35px;
+}
+
+.sub-content14{
+    margin-left: 30px;
+    margin-top: 45px;
+    width: 400px;
+}
+
+.sub-content14 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 32px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content14 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sub-content14 p a{
+    text-decoration: none;
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(26, 115, 232);
+}
+
+.sub-content14 p a:hover{
+    text-decoration: underline;
+}
+
+.button10 a{
+ font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+text-decoration: none;
+}
+
+.button10{
+    margin-top: 20px;
+     font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(26, 115, 232);
+border-radius: 30px ;
+border:2px solid rgb(57, 114, 198);
+padding: 12px 30px ;
+margin-right: 170px;
+text-align: center;
+}
+
+.button10:hover{
+    border: 0px none;
+    border-radius: none;
+}
+
+.sub1-content14{
+    margin-left: 30px;
+    margin-top: 45px;
+    width: 400px;
+}
+
+.sub1-content14 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub1-content14 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sigh a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);   
+}
+
+.sigh{
+    margin-top: 25px;
+}
+
+.sub2-content14{
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-top: 45px;
+    width: 400px;
+}
+
+.sub2-content14 p a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36);
+}
+
+.sub2-content14 h3{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(32, 33, 36);
+margin-top: 20px;
+}
+
+.sigh a{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+color: rgb(32, 33, 36); 
+}
+
+.sigh1{
+    margin-top: 25px;
+}
+
+.content15{
+    text-align: center;
+    margin-top: 70px;
+}
+
+.sub-content15 h1{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 48px;
+font-weight: 700;
+line-height: 60px;
+color: rgb(32, 33, 36);
+}
+
+.sub-content15 p{
+    font-family: "Google Sans", "Noto Sans", "Noto Sans JP", "Noto Sans KR", "Noto Naskh Arabic", "Noto Sans Thai", "Noto Sans Hebrew", "Noto Sans Bengali", sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(32, 33, 36);
+margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background-color: rgb(32, 19, 19);
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    margin: 0px;
+    padding: 20px;
+    align-items: center;
+}
+
+.navbar ul li{
+    padding: 10px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 17.84px;
+font-weight: 700;
+line-height: 23.76px;
+color: rgb(230, 226, 210);
+margin: 20px;
+}
+
+.navbar .special1{
+    margin-right: auto;
+}
+
+.navbar .special2{
+    margin-left: auto;
+    background-color: red;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.navbar .special2:hover{
+    border: 1px solid black;
+    text-decoration: underline;
+}
+
+.navbar .special a:hover{
+    text-decoration: underline;
+    color: rgb(226, 188, 38);
+} 
+
+.navbar .special3 a{
+    color: rgb(226, 188, 38);
+}
+
+.content{
+    margin: 0;
+    margin-left: 270px;
+}
+
+.content1{
+    padding: 20px;
+}
+
+.content .content1 h1{
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 49.5px;
+font-weight: 700;
+line-height: 56.925px;
+color: rgb(250, 249, 249);
+margin: 50px;
+}
+
+.content p{
+   font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 30.5px;
+font-weight: 400;
+line-height: 40.5px;
+color: rgb(234, 230, 228);
+margin: 20px;
+}
+
+.content p a{
+    font-size: 30.5px;
+    color: rgb(255, 212, 89);
+}
+
+.content hr{
+    margin: 50px 0;
+    width: 700px;
+}
+.content3{
+    display: flex;
+}
+
+.content3 ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    width: 100%;
+}
+
+.content3 ul li{
+    padding: 0 20px;
+}
+
+.content3 ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.content3 .pick{
+    margin-right: auto;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 0 10px;
+}
+
+.content4 h1{
+    margin-top: 30px;
+    font-size: 30px;
+    padding-top: 10px;
+}
+
+.content4 p{
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.content5{
+    margin-top: 60px;
+    border: 2px solid black;
+    padding: 20px;
+
+}
+
+.content5 h1{
+    font-size: 35px;
+}
+.content5 p{
+    margin: 20px;
+    font-size: 20px;
+}
+.pick a:hover{
+    color: burlywood;
+}
+.pick1 a{
+    text-decoration: dotted;
+}
+.content5 hr{
+    margin:right 90px;
+}
+
+
+
+
