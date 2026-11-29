@@ -1,0 +1,623 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    background-color: rgb(32, 19, 19);
+    padding-bottom: 50px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    background-color: rgb(32, 19, 19);
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    width: 100%;
+    padding: 20px;
+}
+
+.navbar ul li {
+    padding: 0 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+    font-size: 14.84px;
+    font-weight: 700;
+    line-height: 18.216px;
+    color: rgb(234, 230, 228);
+}
+
+/* Home stays on the left */
+.navbar .middle1 {
+    margin-right: auto;
+}
+
+/* Center links */
+.navbar .middle {
+    margin: 0 10px;
+}
+
+/* Get started stays on the right */
+.navbar .middle2 {
+    margin-left: auto;
+}
+.navbar .middle2 a{
+    background-color: rgb(224, 49, 49);
+    color: rgb(234, 230, 228);
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+.navbar .middle2 a:hover{
+     border:1px solid black;
+    box-shadow: #E03131 0px 0px 10px 0px;
+}
+.hero{
+    margin: 50px 25%;
+    padding: 20px;
+}
+.hero h1{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 61.5px;
+    color: rgb(234, 230, 228);
+}
+.hero p{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.6px;
+    color: rgb(234, 230, 228);
+}
+.hero p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 27px;
+font-weight: 400;
+line-height: 40.5px;
+color: rgb(255, 212, 89);
+}
+hr{
+    margin: 50px 0px;
+}
+.hero1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero1 div{
+    padding: 20px;
+    border: 1px solid #443735;
+    border-radius: 25px;
+}
+
+.hero1 div a{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 18px;
+font-weight: 700;
+line-height: 18px;
+color: rgb(255, 255, 255);
+text-decoration: none;
+}
+.hero1 div:hover{
+    background-color: #FEE6A2;
+    color:  rgb(32, 19, 19);
+}
+.hero1 div a:hover{
+    color:  rgb(32, 19, 19);
+}
+.hero1 .sub1{
+    background-color: #FFC726;
+    padding: 15px;
+    border-radius: 25px;
+    color: rgb(32, 19, 19);
+}
+.hero1 .sub1 a{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 18px;
+    color:  rgb(32, 19, 19);
+    text-decoration: none;
+
+}
+.hero1 .sub1 a:hover{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 18px;
+    color:  rgb(32, 19, 19);
+    text-decoration: none;
+}
+.hero1 .sub1:hover{
+    background-color: #FFC726;
+    color:  rgb(32, 19, 19);
+}
+.hero1 .sub5{
+    border:none;
+}
+.hero1 .sub5 a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 22.5px;
+    font-weight: 400;
+    line-height: 38.25px;
+    color:   rgb(255, 255, 255);
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+
+}
+.hero1 .sub5:hover{
+    background-color:  rgb(32, 19, 19);
+    color:  rgb(32, 19, 19);
+}
+.hero1 .sub5 a:hover{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 22.5px;
+font-weight: 400;
+line-height: 38.25px;
+color: rgb(255, 199, 38);
+   text-decoration:none;
+
+}
+.hero2{
+    
+    padding: 20px;
+}
+.hero2 span{
+    color:#FFE7A3;
+}
+.hero2 .pub1{
+    margin-top: 20px;
+
+}
+.hero2 h2{
+    color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero2 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero2 p{
+    padding: 10px 0px;
+}
+.hero2 .pub2 a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero2 .pub2 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero3{
+    background-color:#2F1C1C;
+    width: auto;
+    height: auto;
+    padding-top: 20px;
+    padding-bottom: 5px;
+    margin-top: 100px;
+}
+.hero3 .hero3main{
+    margin:0 50px;
+}
+.hero3 h2{
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 40.95px;
+color: rgb(250, 249, 249);
+}
+.hero3 .parentq{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.hero3 .hero3main .parentq .qub1 p{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 18px;
+font-weight: 400;
+line-height: 30.6px;
+color: rgb(234, 230, 228);
+}
+.hero3 .hero3main .parentq .qub1 input{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid #D5D0CF;
+    background-color: transparent;
+    margin-left: 0px;
+    padding-right: 300px;
+}
+.hero3 .hero3main .parentq .qub1 input:focus{
+    outline: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid #E03131;
+    background-color: transparent;
+    margin-left: 0px;
+    padding-right: 300px;
+}
+.hero3 .hero3main .parentq .qub2 input{
+    background-color: #E03131;
+    border: none;
+    padding: 20px 40px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 25px;
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 18px;
+font-weight: 700;
+line-height: 18px;
+color: rgb(255, 255, 255);
+}
+.hero3 .hero3main .parentq .qub2 input:hover{
+    border:1px solid black;
+    box-shadow: #E03131 0px 0px 10px 0px;
+}
+.hero3 .parentq1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    background-color: rgb(32, 19, 19);
+}
+.hero3 .parentq1 div{
+     margin:10px 50px;
+}
+.hero3 .parentq1 .qub3 p{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 30.6px;
+color: rgb(234, 230, 228);
+}
+.hero3 .parentq1 .qub4 a{
+    color:#D0C590;
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 18px;
+font-weight: 700;
+line-height: 30.6px;
+    text-decoration: underline dotted;
+}
+.hero3 .parentq1 .qub4 a:hover{
+    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 18px;
+font-weight: 700;
+line-height: 30.6px;
+color: rgb(255, 199, 38);
+    text-decoration: none;
+}
+.hero4{
+    margin-top: 50px;
+}
+.hero4 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero4 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero4 p{
+    padding: 10px 0px;
+}
+.hero4 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero4 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero4 p span{
+    color:#D0C590;
+}
+.hero4 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero5{
+    margin-top: 50px;
+}
+.hero5 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero5 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero5 p{
+    padding: 10px 0px;
+}
+.hero5 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero5 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero5 p span{
+    color:#D0C590;
+}
+.hero5 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero6{
+    margin-top: 50px;
+}
+.hero6 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero6 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero6 p{
+    padding: 10px 0px;
+}
+.hero6 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero6 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero6 p span{
+    color:#D0C590;
+}
+.hero6 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero7{
+    margin-top: 50px;
+}
+.hero7 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero7 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero7 p{
+    padding: 10px 0px;
+}
+.hero7 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero7 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero7 p span{
+    color:#D0C590;
+}
+.hero7 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero8{
+    margin-top: 50px;
+}
+.hero8 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero8 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero8 p{
+    padding: 10px 0px;
+}
+.hero8 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero8 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero8 p span{
+    color:#D0C590;
+}
+.hero8 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero9{
+    margin-top: 50px;
+}
+.hero9 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero9 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero9 p{
+    padding: 10px 0px;
+}
+.hero9 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero9 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero9 p span{
+    color:#D0C590;
+}
+.hero9 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero10{
+    margin-top: 50px;
+}
+.hero10 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero10 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero10 p{
+    padding: 10px 0px;
+}
+.hero10 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero10 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero10 p span{
+    color:#D0C590;
+}
+.hero10 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero11{
+    margin-top: 50px;
+}
+.hero11 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero11 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero11 p{
+    padding: 10px 0px;
+}
+.hero11 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero11 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero11 p span{
+    color:#D0C590;
+}
+.hero11 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
+.hero12{
+    margin-top: 50px;
+}
+.hero12 h2{
+     margin-top: 20px;
+     color:#D5D0CF;
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 31.5px;
+font-weight: 700;
+line-height: 36.225px;
+}
+.hero12 h2:hover{
+    color: rgb(255, 199, 38);
+}
+.hero12 p{
+    padding: 10px 0px;
+}
+.hero12 p a{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 23.76px;
+    color:#D5D0CF;
+    text-decoration:none;
+}
+.hero12 a:hover{
+    color:rgb(255, 199, 38)
+}
+.hero12 p span{
+    color:#D0C590;
+}
+.hero12 p span:hover{
+    color: rgb(255, 199, 38);
+    cursor: pointer;
+}
