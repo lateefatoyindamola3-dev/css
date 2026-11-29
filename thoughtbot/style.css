@@ -31,25 +31,31 @@
 }
 
 .navbar ul li a {
-    text-decoration: none;
-    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
-    font-size: 14.84px;
-    font-weight: 700;
-    line-height: 18.216px;
-    color: rgb(234, 230, 228);
+   font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
+font-size: 15.84px;
+font-weight: 700;
+line-height: 18.216px;
+color: rgb(234, 230, 228);
+text-decoration: none;
 }
 
-/* Home stays on the left */
+.navbar ul li a:hover{
+    color: rgb(241, 194, 36);
+}
+
+.navbar .middle3 a{
+    text-decoration: none;
+    color: rgb(241, 194, 36);
+}
+
 .navbar .middle1 {
     margin-right: auto;
 }
 
-/* Center links */
 .navbar .middle {
     margin: 0 10px;
 }
 
-/* Get started stays on the right */
 .navbar .middle2 {
     margin-left: auto;
 }
@@ -64,22 +70,25 @@
     box-shadow: #E03131 0px 0px 10px 0px;
 }
 .hero{
-    margin: 50px 25%;
+    margin-top: 120px;
+    margin-left: 200px;
+    margin-right: 200px;
     padding: 20px;
 }
 .hero h1{
-    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
-    font-size: 50px;
-    font-weight: 700;
-    line-height: 61.5px;
-    color: rgb(234, 230, 228);
+    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 49.5px;
+font-weight: 700;
+line-height: 56.925px;
+color: rgb(250, 249, 249);
 }
-.hero p{
-    font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
-    font-size: 20px;
-    font-weight: 400;
-    line-height: 24.6px;
-    color: rgb(234, 230, 228);
+.hero .sigh{
+    margin-top: 20px;
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 27px;
+font-weight: 400;
+line-height: 40.5px;
+color: rgb(234, 230, 228);
 }
 .hero p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -89,17 +98,28 @@ line-height: 40.5px;
 color: rgb(255, 212, 89);
 }
 hr{
-    margin: 50px 0px;
+    margin-top: 30px;
+    width: 800px;
 }
 .hero1{
+    margin-top: 30px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    gap: 15px;
+}
+
+.hero1 .sub{
+    padding: 15px;
+    border-radius: 25px;
+}
+
+.hero1 .sub a{
+    padding: 4px;
 }
 .hero1 div{
-    padding: 20px;
+    padding: 12px;
     border: 1px solid #443735;
-    border-radius: 25px;
+    border-radius: 20px;
 }
 
 .hero1 div a{
@@ -171,36 +191,59 @@ color: rgb(255, 199, 38);
 
 }
 .hero2{
-    
-    padding: 20px;
+    width: 800px;
+     margin-right: 30px;
+     margin-top: 30px;
 }
-.hero2 span{
+.hero2 p a{
     color:#FFE7A3;
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 27px;
 }
-.hero2 .pub1{
-    margin-top: 20px;
 
+.hero2 p a:hover{
+      color: rgb(255, 199, 38);
 }
+
+.hero2 p{
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 27px;
+color: rgb(234, 230, 228);
+}
+
 .hero2 h2{
-    color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
 font-weight: 700;
 line-height: 36.225px;
+color: rgb(234, 230, 228);
 }
 .hero2 h2:hover{
     color: rgb(255, 199, 38);
 }
 .hero2 p{
-    padding: 10px 0px;
+    margin-top: 10px;
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
 }
+
+.her2 .pub2{
+    margin-top: 10px;
+}
+
 .hero2 .pub2 a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 15.84px;
 font-weight: 700;
 line-height: 23.76px;
-
-    color:#D5D0CF;
+ color:#D5D0CF;
     text-decoration:none;
 }
 .hero2 .pub2 a:hover{
@@ -208,11 +251,12 @@ line-height: 23.76px;
 }
 .hero3{
     background-color:#2F1C1C;
-    width: auto;
+    width: 700px;
     height: auto;
     padding-top: 20px;
     padding-bottom: 5px;
     margin-top: 100px;
+    justify-content: center;
 }
 .hero3 .hero3main{
     margin:0 50px;
@@ -259,8 +303,8 @@ color: rgb(234, 230, 228);
 .hero3 .hero3main .parentq .qub2 input{
     background-color: #E03131;
     border: none;
-    padding: 20px 40px;
-    margin: 10px;
+    padding: 15px 30px;
+    margin-right: 75px;
     cursor: pointer;
     border-radius: 25px;
     font-family: "Jet Brains", Monaco, Consolas, "Lucida Console", monospace;
@@ -307,21 +351,35 @@ color: rgb(255, 199, 38);
     text-decoration: none;
 }
 .hero4{
-    margin-top: 50px;
+    margin-top: 90px;
 }
 .hero4 h2{
      margin-top: 20px;
-     color:#D5D0CF;
-    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
 font-weight: 700;
 line-height: 36.225px;
+color: rgb(234, 230, 228);
 }
 .hero4 h2:hover{
     color: rgb(255, 199, 38);
 }
-.hero4 p{
-    padding: 10px 0px;
+.hero4 .ceddy{
+    margin-top: 10px;
+   font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero4 .omoh{
+    margin-top: 10px;
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
 }
 .hero4 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -330,6 +388,9 @@ font-weight: 700;
 line-height: 23.76px;
     color:#D5D0CF;
     text-decoration:none;
+}
+.hero4 p{
+    margin-top: 10px;
 }
 .hero4 a:hover{
     color:rgb(255, 199, 38)
@@ -342,28 +403,48 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero5{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero5 h2{
      margin-top: 20px;
-     color:#D5D0CF;
-    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
 font-weight: 700;
 line-height: 36.225px;
+color: rgb(234, 230, 228);
 }
 .hero5 h2:hover{
     color: rgb(255, 199, 38);
 }
-.hero5 p{
-    padding: 10px 0px;
-}
-.hero5 p a{
+
+.hero5 .dada{
+    margin-top: 10px;
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero5 .mama{
+    margin-top: 10px;
+    font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero5 p{
+    margin-top: 10px;
+}
+
+.hero5 p a{
+   font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 15.84px;
 font-weight: 700;
 line-height: 23.76px;
-    color:#D5D0CF;
+color: rgb(234, 230, 228);
     text-decoration:none;
 }
 .hero5 a:hover{
@@ -377,22 +458,40 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero6{
-    margin-top: 50px;
+    margin-top: 70px;
 }
 .hero6 h2{
-     margin-top: 20px;
-     color:#D5D0CF;
-    font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
+     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
 font-weight: 700;
 line-height: 36.225px;
+color: rgb(234, 230, 228);
 }
 .hero6 h2:hover{
     color: rgb(255, 199, 38);
 }
-.hero6 p{
-    padding: 10px 0px;
+.hero6 .done{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
 }
+
+.hero6 .box{
+    margin-top: 10px;
+      font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero6 p{
+    margin-top: 10px;
+}
+
 .hero6 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 15.84px;
@@ -412,11 +511,10 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero7{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero7 h2{
-     margin-top: 20px;
-     color:#D5D0CF;
+color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
 font-weight: 700;
@@ -425,8 +523,26 @@ line-height: 36.225px;
 .hero7 h2:hover{
     color: rgb(255, 199, 38);
 }
+
+.hero .dami{
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero7 .boot{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
 .hero7 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero7 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -447,10 +563,9 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero8{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero8 h2{
-     margin-top: 20px;
      color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
@@ -461,7 +576,7 @@ line-height: 36.225px;
     color: rgb(255, 199, 38);
 }
 .hero8 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero8 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -470,6 +585,23 @@ font-weight: 700;
 line-height: 23.76px;
     color:#D5D0CF;
     text-decoration:none;
+}
+
+.hero8 .view{
+     margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero8 .naso{
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
 }
 .hero8 a:hover{
     color:rgb(255, 199, 38)
@@ -482,10 +614,9 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero9{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero9 h2{
-     margin-top: 20px;
      color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
@@ -495,8 +626,25 @@ line-height: 36.225px;
 .hero9 h2:hover{
     color: rgb(255, 199, 38);
 }
+
+.hero9 .quat{
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero9 .dell{
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
 .hero9 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero9 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -517,10 +665,9 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero10{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero10 h2{
-     margin-top: 20px;
      color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
@@ -531,7 +678,7 @@ line-height: 36.225px;
     color: rgb(255, 199, 38);
 }
 .hero10 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero10 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -541,6 +688,24 @@ line-height: 23.76px;
     color:#D5D0CF;
     text-decoration:none;
 }
+.hero10 .suli{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero10 .damo{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
 .hero10 a:hover{
     color:rgb(255, 199, 38)
 }
@@ -552,10 +717,9 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero11{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero11 h2{
-     margin-top: 20px;
      color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
@@ -566,7 +730,7 @@ line-height: 36.225px;
     color: rgb(255, 199, 38);
 }
 .hero11 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero11 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -576,6 +740,25 @@ line-height: 23.76px;
     color:#D5D0CF;
     text-decoration:none;
 }
+
+.hero11 .straw{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero11 .viky{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
 .hero11 a:hover{
     color:rgb(255, 199, 38)
 }
@@ -587,10 +770,9 @@ line-height: 23.76px;
     cursor: pointer;
 }
 .hero12{
-    margin-top: 50px;
+    margin-top: 60px;
 }
 .hero12 h2{
-     margin-top: 20px;
      color:#D5D0CF;
     font-family: Cosmica, "Helvetica Neue", Helvetica, Arial, sans-serif;
 font-size: 31.5px;
@@ -601,7 +783,7 @@ line-height: 36.225px;
     color: rgb(255, 199, 38);
 }
 .hero12 p{
-    padding: 10px 0px;
+    margin-top: 10px;
 }
 .hero12 p a{
     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -611,6 +793,25 @@ line-height: 23.76px;
     color:#D5D0CF;
     text-decoration:none;
 }
+
+.hero12 .join{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
+.hero12 .final{
+    margin-top: 10px;
+     font-family: PPMori, "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 20.25px;
+font-weight: 400;
+line-height: 30.375px;
+color: rgb(234, 230, 228);
+}
+
 .hero12 a:hover{
     color:rgb(255, 199, 38)
 }
