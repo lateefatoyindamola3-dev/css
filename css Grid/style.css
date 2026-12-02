@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 100px ;
+    row-gap: 2em;
+    column-gap: 2em;
+    grid-auto-columns: 100px;
+}
+
+.box{
+    background-color: black;
+}

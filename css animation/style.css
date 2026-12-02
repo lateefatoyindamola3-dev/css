@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    display: flex;
+}
+
+div{
+    background-image: url(movement.jpg);
+    width: 100%;
+    background-size: contain;
+    height: 600px;
+}
+
+.car{
+    margin-top: 400px;
+    height: 200px;
+    width: 200px;
+}
+
+.animated-car{
+    animation:car 1s ease-in-out infinite alternate;
+}
+
+.vehicle{
+    height: 200px;
+    width: 200px;
+    margin-top: 400px;
+    margin-left: 450px;
+}
+
+.animated-vehicle{
+    animation:vehicle 1s ease-in-out infinite alternate;
+}
+
+@keyframes car{
+    from{
+        transform: translateX();
+    }
+    to{
+        transform:translateX(500px)
+    }
+}
+
+@keyframes vehicle{
+    from{
+        transform: translateX(900px);
+    }
+    to{
+        transform:translateX(-400px)
+    }
+}
